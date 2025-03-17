@@ -5,6 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>English Janala</title>
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
     <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +29,12 @@
         .hindSiliguri {
             font-family: 'Hind Siliguri', sans-serif;
         }
+
+        .active {
+            background-color: rgb(66, 42, 213);
+            color: white;
+            border-color: rgb(66, 42, 213);
+        }
     </style>
 
 
@@ -38,12 +50,16 @@
                             src="./Assets/logo.png" alt="">জানালা</a>
                 </div>
                 <div class="navbar-end  flex gap-4">
-                    <a href="#faq" class="btn  text-[rgb(66,42,213)] border-[rgb(66,42,213)] hover:text-white hover:bg-[rgb(66,42,213)]"><img
+                    <a href="#faq"
+                        class="btn  text-[rgb(66,42,213)] border-[rgb(66,42,213)] hover:text-white hover:bg-[rgb(66,42,213)]"><img
                             src="./Assets/fa-circle-question.png" alt="" class="bg-white p-1 rounded-full">FAQ</a>
-                    <a href="#vocabulary" class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]  hover:text-white hover:bg-[rgb(66,42,213)]"><img
-                            src="./Assets/fa-book-open.png" alt=""  class="bg-white p-1 rounded-full">Learn</a>
-                    <a class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]  hover:text-white hover:bg-[rgb(66,42,213)]"><img
-                            src="./Assets/fa-arrow-right-from-bracket.png" alt=""  class="bg-white p-1 rounded-full">Logout</a>
+                    <a href="#vocabulary"
+                        class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]  hover:text-white hover:bg-[rgb(66,42,213)]"><img
+                            src="./Assets/fa-book-open.png" alt="" class="bg-white p-1 rounded-full">Learn</a>
+                    <a
+                        class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]  hover:text-white hover:bg-[rgb(66,42,213)]"><img
+                            src="./Assets/fa-arrow-right-from-bracket.png" alt=""
+                            class="bg-white p-1 rounded-full">Logout</a>
                 </div>
             </div>
         </nav>
@@ -82,16 +98,22 @@
             <h2 class="font-bold text-center text-5xl mb-10"><span class="text-sky-500">Let's</span> Learn Vocabularies
             </h2>
 
-            <div id="lesson-btn" class="flex items-center justify-center gap-4">
+            <div id="lesson-btn" class="flex items-center justify-center mb-10 gap-4">
             </div>
-            <div id="lesson-content" class="bg-slate-100 rounded-lg">
-                <div class="text-center py-16">
+            <div class="bg-slate-100 rounded-lg pb-10">
+                <div id="no-content" class="text-center py-16">
+
                     <p class="text-gray-500 my-5 text-2xl">আপনি এখনো কোন Lesson Select করেন নাই</p>
                     <h2 class="font-bold text-5xl">একটি Lesson Select করুন।</h2>
                 </div>
 
+                <div id="lesson-content" class="m-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+                </div>
+
+
             </div>
-                
+
 
         </section>
 
@@ -108,20 +130,20 @@
                 <div class="collapse-title font-semibold">The difference between var, let, and const</div>
                 <div class="collapse-content text-sm">
                     The main difference between var , let and const are :
-                   
-                        <li>
-                            <strong>var:</strong> Declares variables with function or global scope and allows
-                            re-declaration and updates within the same scope.
-                        </li>
-                        <li>
-                            <strong>let:</strong> Declares variables with block scope, allowing updates but not
-                            re-declaration within the same block.
-                        </li>
-                        <li>
-                            <strong>const:</strong> Declares block-scoped variables that cannot be reassigned after
-                            their initial assignment.
-                        </li>
-                 
+
+                    <li>
+                        <strong>var:</strong> Declares variables with function or global scope and allows
+                        re-declaration and updates within the same scope.
+                    </li>
+                    <li>
+                        <strong>let:</strong> Declares variables with block scope, allowing updates but not
+                        re-declaration within the same block.
+                    </li>
+                    <li>
+                        <strong>const:</strong> Declares block-scoped variables that cannot be reassigned after
+                        their initial assignment.
+                    </li>
+
                 </div>
             </div>
             <div class="collapse collapse-plus bg-base-100 border border-base-300">
@@ -176,7 +198,9 @@
             <div class="collapse collapse-plus bg-base-100 border border-base-300">
                 <input type="radio" name="my-accordion-3" />
                 <div class="collapse-title font-semibold">How closures work in JavaScript</div>
-                <div class="collapse-content text-sm">A closure is a function that allows access to variables from its outer function and global variables, even after the outer function has finished executing. This enables functions to “remember” their environment.     
+                <div class="collapse-content text-sm">A closure is a function that allows access to variables from its
+                    outer function and global variables, even after the outer function has finished executing. This
+                    enables functions to “remember” their environment.
                 </div>
             </div>
         </section>

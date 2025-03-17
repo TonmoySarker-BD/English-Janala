@@ -38,12 +38,12 @@
                             src="./Assets/logo.png" alt="">জানালা</a>
                 </div>
                 <div class="navbar-end  flex gap-4">
-                    <a href="#faq" class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]"><img
-                            src="./Assets/fa-circle-question.png" alt="">FAQ</a>
-                    <a href="#vocabulary" class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]"><img
-                            src="./Assets/fa-book-open.png" alt="">Learn</a>
-                    <a class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]"><img
-                            src="./Assets/fa-arrow-right-from-bracket.png" alt="">Logout</a>
+                    <a href="#faq" class="btn  text-[rgb(66,42,213)] border-[rgb(66,42,213)] hover:text-white hover:bg-[rgb(66,42,213)]"><img
+                            src="./Assets/fa-circle-question.png" alt="" class="bg-white p-1 rounded-full">FAQ</a>
+                    <a href="#vocabulary" class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]  hover:text-white hover:bg-[rgb(66,42,213)]"><img
+                            src="./Assets/fa-book-open.png" alt=""  class="bg-white p-1 rounded-full">Learn</a>
+                    <a class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]  hover:text-white hover:bg-[rgb(66,42,213)]"><img
+                            src="./Assets/fa-arrow-right-from-bracket.png" alt=""  class="bg-white p-1 rounded-full">Logout</a>
                 </div>
             </div>
         </nav>
@@ -61,8 +61,8 @@
                         </p>
                         <div class="flex gap-4 flex-col">
                             <fieldset class="fieldset">
-                                <input type="email" class="input" placeholder="Enter Your Name" />
-                                <input type="password" class="input" placeholder="Password" />
+                                <input type="text" class="input" placeholder="Enter Your Name" />
+                                <input type="text" class="input" placeholder="Enter Your Code (123456)" />
                             </fieldset>
                             <div>
                                 <button class="btn btn-primary">Get Started</button>
@@ -82,7 +82,24 @@
             <h2 class="font-bold text-center text-5xl mb-10"><span class="text-sky-500">Let's</span> Learn Vocabularies
             </h2>
 
+            <div id="lesson-btn" class="flex items-center justify-center gap-4">
+            </div>
+            <div id="lesson-content" class="bg-slate-100 rounded-lg">
+                <div class="text-center py-16">
+                    <p class="text-gray-500 my-5 text-2xl">আপনি এখনো কোন Lesson Select করেন নাই</p>
+                    <h2 class="font-bold text-5xl">একটি Lesson Select করুন।</h2>
+                </div>
+
+            </div>
+                
+
         </section>
+
+
+
+
+
+        <!-- FAQ Section  -->
         <section id="faq" class="my-5">
             <h2 class="font-bold text-center text-5xl mb-10"><span class="text-sky-500"> Frequently </span>Asked
                 Questions</h2>
@@ -159,8 +176,7 @@
             <div class="collapse collapse-plus bg-base-100 border border-base-300">
                 <input type="radio" name="my-accordion-3" />
                 <div class="collapse-title font-semibold">How closures work in JavaScript</div>
-                <div class="collapse-content text-sm">A closure is a function that allows access to variables from its outer function and global variables, even after the outer function has finished executing. This enables functions to “remember” their environment.
-                    
+                <div class="collapse-content text-sm">A closure is a function that allows access to variables from its outer function and global variables, even after the outer function has finished executing. This enables functions to “remember” their environment.     
                 </div>
             </div>
         </section>
@@ -192,7 +208,7 @@
         </div>
     </footer>
 
-
+    <script src="./JS/script.js"></script>
 </body>
 
 </html>

@@ -1,30 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>English Janala</title>
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
 
     <!-- Daisy UI + Tailwind CSS -->
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .hindSiliguri {
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+    </style>
+
+
 </head>
+
 <body>
-    <header>
-        <nav class=" border border-[rgb(198,_189,_189)] backdrop-blur-[40px] box-border">
-            <div class="navbar bg-[linear-gradient(to_top,_#d2d2d230,_#80808030)] shadow-sm ">
+    <!-- Header Section -->
+    <header class="">
+        <nav class="border border-[rgb(198,_189,_189)] backdrop-blur-[40px] box-border">
+            <div class="px-32 navbar bg-[linear-gradient(to_top,_#d2d2d230,_#80808030)] shadow-sm  ">
                 <div class="navbar-start">
-                  <a class="flex items-center font-bold px-4 text-xl" href="./index.html">English<img src="./Assets/logo.png" alt="">জানালা</a>
+                    <a class="flex items-center font-bold text-xl" href="./index.html">English<img
+                            src="./Assets/logo.png" alt="">জানালা</a>
                 </div>
-                <div class="navbar-end space-x-4">
-                  <a class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]"><img src="./Assets/fa-circle-question.png" alt="">FAQ</a>
-                  <a class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]"><img src="./Assets/fa-book-open.png" alt="">Learn</a>
-                  <a class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]"><img src="./Assets/fa-arrow-right-from-bracket.png" alt="">Logout</a>
+                <div class="navbar-end  flex gap-4">
+                    <a href="#faq" class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]"><img
+                            src="./Assets/fa-circle-question.png" alt="">FAQ</a>
+                    <a href="#vocabulary" class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]"><img
+                            src="./Assets/fa-book-open.png" alt="">Learn</a>
+                    <a class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]"><img
+                            src="./Assets/fa-arrow-right-from-bracket.png" alt="">Logout</a>
                 </div>
-              </div>
+            </div>
         </nav>
-        
+        <section class="">
+            <div class="p-32">
+                <div class="flex  flex-col  lg:flex-row-reverse">
+                    <div>
+                        <img src="./Assets/hero-student.png" />
+                    </div>
+                    <div class="flex flex-col justify-center">
+                        <h1 class="text-5xl font-bold"><span class="text-sky-500">English </span> is Easy!!</h1>
+                        <p class="py-6 w-3/5 font-semibold text-gray-500 hindSiliguri text-lg">
+                            আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান,
+                            আমাদের Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ
+                        </p>
+                        <div class="flex gap-4 flex-col">
+                            <fieldset class="fieldset">
+                                <input type="email" class="input" placeholder="Enter Your Name" />
+                                <input type="password" class="input" placeholder="Password" />
+                            </fieldset>
+                            <div>
+                                <button class="btn btn-primary">Get Started</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
     </header>
+
+    <!-- Main Section -->
+    <main>
+        <section id="vocabulary" class="my-5">
+            <h2 class="font-bold text-center text-5xl"><span class="text-sky-500">Let's</span> Learn Vocabularies</h2>
+
+        </section>
+        <section id="faq" class="my-5">
+            <h2 class="font-bold text-center text-5xl"><span class="text-sky-500"> Frequently </span>Asked Questions</h2>
+            
+        </section>
+
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="flex justify-between border-t-2 border-[rgb(255,235,235)] items-center py-20 px-32">
+        <div class="flex flex-col gap-5">
+            <a class="flex items-center font-bold text-xl" href="./index.html">English<img src="./Assets/logo.png"
+                    alt="">জানালা</a>
+            
+            <h2 class="hindSiliguri text-black">ইংরেজি শিখুন সহজে</h2>
+            <p class="text-black">Providing ED-Tech Applications since 2025</p>
+        </div>
+        <div class="flex flex-col gap-5">
+            <h2 class="font-bold text-gray-500">FOLLOW US</h2>
+            <div class="social flex gap-4 items-center">
+                <a target="_blank" href="https://www.facebook.com/TonmoySarkerBD"><img src="./Assets/fb-thumb.png" alt=""></a>
+                <a target="_blank" href="https://www.youtube.com/@TonmoySarkerBD"><img src="./Assets/youtube-thumb.png" alt=""></a>
+                <a target="_blank" href="https://www.instagram.com/TonmoySarkerBD"><img src="./Assets/instagram-thumb.png" alt=""></a>
+                <a target="_blank" href="https://www.github.com/TonmoySarkerBD"><img src="./Assets/github-thumb.png" alt=""></a>
+            </div>
+        </div>
+    </footer>
+ 
+
 </body>
+
 </html>

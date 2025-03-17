@@ -91,13 +91,13 @@ function createWordCard(words) {
     card.innerHTML = `
         <div class="bg-base-100 shadow-lg rounded-lg ">
 <div class="border-2 border-slate-200 rounded-lg m-5">
-                        <div class="h-80 text-center flex flex-col items-center justify-center gap-5">
+                        <div class="h-96 text-center flex flex-col items-center justify-center gap-5">
                           <h2 class="font-bold text-4xl">${word.word}</h2>
                           <p class="text-xl text-black">Meaning /Pronounciation</p>
-                          <h2 class="text-4xl font-bold text-gray-600">"${word.meaning} / ${word.pronunciation}"</h2>
+                          <h2 class="text-2xl font-bold text-gray-600">"${word.meaning || "কোনো অর্থ নেই !"} / ${word.pronunciation || "কোনো উচ্চারণ নেই !"}"</h2>
                           
                           <div class="flex justify-between p-10 w-full">
-                            <button class="btn border-none p-4 bg-slate-200"><i class="fa-solid fa-info"></i></button>
+                            <button  onclick="Modalinfo(${word.id})" class="btn border-none p-4 bg-slate-200"><i class="fa-solid fa-info"></i></button>
                             <button class="btn  border-none p-4 bg-slate-200"><i class="fa-solid fa-volume-high"></i></button>
                             
                           </div>
@@ -110,8 +110,41 @@ function createWordCard(words) {
   });
 }
 
+const Modalinfo = async (id) => {
 
+  const response = await fetch(`https://openapi.programming-hero.com/api/word/${id}`);
+  const resData = await response.json();
+
+  const keyWord = resData.data.word || "No Word available";
+  const meaning = resData.data.meaning || "কোনো অর্থ নেই !";
+  const pronunciation = resData.data.pronunciation || "কোনো উচ্চারণ নেই !";
+  const sentence = resData.data.sentence || "No Sentence available";
+
+  document.getElementById("modalWord").innerHTML = `${keyWord} ( <i class="fa-solid fa-microphone-lines"></i> :  ${pronunciation} )`;
+  document.getElementById('modal-meaning').textContent = meaning;
+  document.getElementById('modal-content').textContent = sentence;
+
+  const newdata = resData.data.synonyms;
+  fetchSynonyms(newdata);
+  document.getElementById('my_modal').showModal();
+
+};
+
+const fetchSynonyms = (synonyms) => {
+  const synContainer = document.getElementById('synonims');
+  synContainer.innerHTML = "";
+
+  if (synonyms.length === 0) {
+      synContainer.innerHTML = "<p class='btn text-gray-600'>No synonyms available</p>";
+      return;
+  }
+  synonyms.forEach((synonim) => {
+      const button = document.createElement("button");
+      button.innerText = synonim;
+      button.classList.add("btn", "m-2" ,"bg-slate-200");
+      synContainer.appendChild(button);
+  });
+};
 
 //   Called All the functions
-
 fetchLesson();

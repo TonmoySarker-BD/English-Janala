@@ -77,11 +77,12 @@
                         </p>
                         <div class="flex gap-4 flex-col">
                             <fieldset class="fieldset">
-                                <input type="text" class="input" placeholder="Enter Your Name" />
-                                <input type="text" class="input" placeholder="Enter Your Code (123456)" />
+                                <input type="text" id="name" class="input" placeholder="Enter Your Name" />
+                                <input type="text" id="password" class="input" placeholder="Enter Your Code (123456)" />
                             </fieldset>
                             <div>
                                 <button class="btn btn-primary">Get Started</button>
+                                
                             </div>
 
                         </div>
@@ -94,6 +95,33 @@
 
     <!-- Main Section -->
     <main class="p-32">
+
+        <!-- For Modals -->
+
+        <dialog id="my_modal" class="modal modal-bottom sm:modal-middle rounded-xl max-md:w-fit">
+            <div class="modal-box p-10">
+                <div class="border-2 border-gray-500 rounded-lg p-5">
+                    
+                    <h1 id="modalWord" class="text-2xl py-4 font-bold"></h1>
+                    <h1 class="text-2xl font-bold">Meaning</h1>
+                    <h1 id="modal-meaning" class="py-5 text-xl"></h1><br>
+                    <h1 class="text-xl font-bold">Example</h1>
+                    <p id="modal-content" class="py-4 text-xl"></p>
+                    <h1 class="text-2xl font-bold">সমার্থক শব্দ গুলো</h1>
+                    <div id="synonims"></div>
+                </div>
+                <div class="modal-action">
+                    <form method="dialog">
+                        <button class="btn border-[#422ad5] text-[#422ad5] hover:text-white hover:bg-[#422ad5]">Complete Learning</button>
+                    </form>
+                </div>
+            </div>
+        </dialog>
+
+        <!-- Vocabulary Section -->
+
+
+
         <section id="vocabulary" class="my-5">
             <h2 class="font-bold text-center text-5xl mb-10"><span class="text-sky-500">Let's</span> Learn Vocabularies
             </h2>

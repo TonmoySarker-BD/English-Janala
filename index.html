@@ -77,14 +77,92 @@
     </header>
 
     <!-- Main Section -->
-    <main>
+    <main class="p-32">
         <section id="vocabulary" class="my-5">
-            <h2 class="font-bold text-center text-5xl"><span class="text-sky-500">Let's</span> Learn Vocabularies</h2>
+            <h2 class="font-bold text-center text-5xl mb-10"><span class="text-sky-500">Let's</span> Learn Vocabularies
+            </h2>
 
         </section>
         <section id="faq" class="my-5">
-            <h2 class="font-bold text-center text-5xl"><span class="text-sky-500"> Frequently </span>Asked Questions</h2>
-            
+            <h2 class="font-bold text-center text-5xl mb-10"><span class="text-sky-500"> Frequently </span>Asked
+                Questions</h2>
+            <div class="collapse collapse-plus bg-base-100 border border-base-300">
+                <input type="radio" name="my-accordion-3" checked="checked" />
+                <div class="collapse-title font-semibold">The difference between var, let, and const</div>
+                <div class="collapse-content text-sm">
+                    The main difference between var , let and const are :
+                   
+                        <li>
+                            <strong>var:</strong> Declares variables with function or global scope and allows
+                            re-declaration and updates within the same scope.
+                        </li>
+                        <li>
+                            <strong>let:</strong> Declares variables with block scope, allowing updates but not
+                            re-declaration within the same block.
+                        </li>
+                        <li>
+                            <strong>const:</strong> Declares block-scoped variables that cannot be reassigned after
+                            their initial assignment.
+                        </li>
+                 
+                </div>
+            </div>
+            <div class="collapse collapse-plus bg-base-100 border border-base-300">
+                <input type="radio" name="my-accordion-3" />
+                <div class="collapse-title font-semibold">The difference between map(), forEach(), and filter()</div>
+                <div class="collapse-content text-sm">
+                    The main difference between map , forEach and filter are :
+
+                    <li>
+                        <strong>map():</strong> Creates a new array with the results of calling a provided function
+                        on every element in the array.
+                    </li>
+                    <li>
+                        <strong>forEach():</strong> Executes a provided function once for each array element.
+                    </li>
+                    <li>
+                        <strong>filter():</strong> Creates a new array with all elements that pass the test
+                        implemented by the provided function.
+                    </li>
+
+                </div>
+            </div>
+            <div class="collapse collapse-plus bg-base-100 border border-base-300">
+                <input type="radio" name="my-accordion-3" />
+                <div class="collapse-title font-semibold">Explain arrow functions and how they are different from
+                    regular functions</div>
+                <div class="collapse-content text-sm">
+                    Regular functions and arrow functions are two common ways to define functions in JavaScript, each
+                    with distinct behaviors. Regular functions offer traditional syntax and this context handling, while
+                    arrow functions provide a concise syntax and lexical this binding, making them ideal for callbacks
+                    and simpler expressions.
+                </div>
+            </div>
+            <div class="collapse collapse-plus bg-base-100 border border-base-300">
+                <input type="radio" name="my-accordion-3" />
+                <div class="collapse-title font-semibold">How JavaScript Promises work</div>
+                <div class="collapse-content text-sm">JavaScript Promises make handling asynchronous operations like API
+                    calls, file loading, or time delays easier. Think of a Promise as a placeholder for a value that
+                    will be available in the future. It can be in one of three states
+
+                    <li>
+                        <strong>Pending:</strong> The task is in the initial state.
+                    </li>
+                    <li>
+                        <strong>Fulfilled:</strong> The task was completed successfully, and the result is available.
+                    </li>
+                    <li>
+                        <strong>Rejected:</strong> The task failed, and an error is provided.
+                </div>
+                </li>
+            </div>
+            <div class="collapse collapse-plus bg-base-100 border border-base-300">
+                <input type="radio" name="my-accordion-3" />
+                <div class="collapse-title font-semibold">How closures work in JavaScript</div>
+                <div class="collapse-content text-sm">A closure is a function that allows access to variables from its outer function and global variables, even after the outer function has finished executing. This enables functions to “remember” their environment.
+                    
+                </div>
+            </div>
         </section>
 
 
@@ -95,21 +173,25 @@
         <div class="flex flex-col gap-5">
             <a class="flex items-center font-bold text-xl" href="./index.html">English<img src="./Assets/logo.png"
                     alt="">জানালা</a>
-            
+
             <h2 class="hindSiliguri text-black">ইংরেজি শিখুন সহজে</h2>
             <p class="text-black">Providing ED-Tech Applications since 2025</p>
         </div>
         <div class="flex flex-col gap-5">
             <h2 class="font-bold text-gray-500">FOLLOW US</h2>
             <div class="social flex gap-4 items-center">
-                <a target="_blank" href="https://www.facebook.com/TonmoySarkerBD"><img src="./Assets/fb-thumb.png" alt=""></a>
-                <a target="_blank" href="https://www.youtube.com/@TonmoySarkerBD"><img src="./Assets/youtube-thumb.png" alt=""></a>
-                <a target="_blank" href="https://www.instagram.com/TonmoySarkerBD"><img src="./Assets/instagram-thumb.png" alt=""></a>
-                <a target="_blank" href="https://www.github.com/TonmoySarkerBD"><img src="./Assets/github-thumb.png" alt=""></a>
+                <a target="_blank" href="https://www.facebook.com/TonmoySarkerBD"><img src="./Assets/fb-thumb.png"
+                        alt=""></a>
+                <a target="_blank" href="https://www.youtube.com/@TonmoySarkerBD"><img src="./Assets/youtube-thumb.png"
+                        alt=""></a>
+                <a target="_blank" href="https://www.instagram.com/TonmoySarkerBD"><img
+                        src="./Assets/instagram-thumb.png" alt=""></a>
+                <a target="_blank" href="https://www.github.com/TonmoySarkerBD"><img src="./Assets/github-thumb.png"
+                        alt=""></a>
             </div>
         </div>
     </footer>
- 
+
 
 </body>
 

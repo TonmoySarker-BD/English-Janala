@@ -27,7 +27,7 @@
         }
 
         .hindSiliguri {
-            font-family : 'Hind Siliguri', sans-serif;
+            font-family: 'Hind Siliguri', sans-serif;
         }
 
         .active {
@@ -43,7 +43,8 @@
 <body>
     <!-- Header Section -->
     <header class="">
-        <nav class="loginPage hidden fixed top-0 left-0 w-full z-50 border border-[rgb(198,_189,_189)] backdrop-blur-[40px] box-border">
+        <nav
+            class="loginPage hidden fixed top-0 left-0 w-full z-50 border border-[rgb(198,_189,_189)] backdrop-blur-[40px] box-border">
             <div class="px-32 navbar bg-[linear-gradient(to_top,_#d2d2d230,_#80808030)] shadow-sm  ">
                 <div class="navbar-start">
                     <a class="flex items-center font-bold text-xl" href="./index.html">English<img
@@ -82,7 +83,7 @@
                             </fieldset>
                             <div>
                                 <button onclick="Login()" class="btn btn-primary">Get Started</button>
-                                
+
                             </div>
 
                         </div>
@@ -101,7 +102,7 @@
         <dialog id="my_modal" class="modal modal-bottom sm:modal-middle rounded-xl max-md:w-fit">
             <div class="modal-box p-10">
                 <div class="border-2 border-gray-500 rounded-lg p-5">
-                    
+
                     <h1 id="modalWord" class="text-2xl py-4 font-bold"></h1>
                     <h1 class="text-2xl font-bold">Meaning</h1>
                     <h1 id="modal-meaning" class="py-5 text-xl"></h1><br>
@@ -112,7 +113,8 @@
                 </div>
                 <div class="modal-action">
                     <form method="dialog">
-                        <button class="btn border-[#422ad5] text-[#422ad5] hover:text-white hover:bg-[#422ad5]">Complete Learning</button>
+                        <button class="btn border-[#422ad5] text-[#422ad5] hover:text-white hover:bg-[#422ad5]">Complete
+                            Learning</button>
                     </form>
                 </div>
             </div>
@@ -134,7 +136,12 @@
                     <p class="text-gray-500 my-5 text-2xl">আপনি এখনো কোন Lesson Select করেন নাই</p>
                     <h2 class="font-bold text-5xl">একটি Lesson Select করুন।</h2>
                 </div>
+                <!-- Loading Area -->
+                <div class="flex justify-center">
+                    <span id="loading" class="loading loading-dots loading-xl hidden"></span>
+                </div>
 
+                <!-- Word Card Area -->
                 <div id="lesson-content" class="m-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
                     
 

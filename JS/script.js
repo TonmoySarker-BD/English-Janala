@@ -29,10 +29,10 @@ function showLesson(lessons) {
     button.addEventListener('click', () => {
 
       const allButtons = container.getElementsByClassName("active");
-            for (let btn of allButtons) {
-                btn.classList.remove('active');
-            }
-            button.querySelector('button').classList.add('active');
+      for (let btn of allButtons) {
+        btn.classList.remove('active');
+      }
+      button.querySelector('button').classList.add('active');
 
       fetchWord(lesson.level_no);
     });
@@ -44,8 +44,12 @@ function showLesson(lessons) {
 
 async function fetchWord(level) {
   try {
+    const loadingSpinner = document.getElementById("loading");
+    loadingSpinner.classList.remove("hidden");
     const response = await fetch(`https://openapi.programming-hero.com/api/level/${level}`);
     const data = await response.json();
+    loadingSpinner.classList.add("hidden");
+    
     if (!data || !data.data || data.data.length === 0) {
 
       const noContent = document.getElementById('no-content');
@@ -55,7 +59,7 @@ async function fetchWord(level) {
       container.innerHTML = '';
 
       const card = document.createElement('div');
-      card.innerHTML =`
+      card.innerHTML = `
       <div id="no-content" class="text-center py-16">
       
                     <div class="flex justify-center items-center">
@@ -135,14 +139,14 @@ const fetchSynonyms = (synonyms) => {
   synContainer.innerHTML = "";
 
   if (synonyms.length === 0) {
-      synContainer.innerHTML = "<p class='btn text-gray-600'>No synonyms available</p>";
-      return;
+    synContainer.innerHTML = "<p class='btn text-gray-600'>No synonyms available</p>";
+    return;
   }
   synonyms.forEach((synonim) => {
-      const button = document.createElement("button");
-      button.innerText = synonim;
-      button.classList.add("btn", "m-2" ,"bg-slate-200");
-      synContainer.appendChild(button);
+    const button = document.createElement("button");
+    button.innerText = synonim;
+    button.classList.add("btn", "m-2", "bg-slate-200");
+    synContainer.appendChild(button);
   });
 };
 
@@ -154,25 +158,25 @@ function Login() {
     alert("Please enter your username!");
 
   } else {
-      if (pass === "123456") {
-          document.getElementById("banner").classList.add("hidden");
-          let elements = document.querySelectorAll(".loginPage");
-          elements.forEach((element) => {
-              element.classList.remove("hidden");
-          });
+    if (pass === "123456") {
+      document.getElementById("banner").classList.add("hidden");
+      let elements = document.querySelectorAll(".loginPage");
+      elements.forEach((element) => {
+        element.classList.remove("hidden");
+      });
 
-          alert("Welcome To English জানালা, " + user + "! 🎉");
+      alert("Welcome To English জানালা, " + user + "! 🎉");
 
-      } else {
-          alert("Incorrect Password! Please try again.");
-      }
+    } else {
+      alert("Incorrect Password! Please try again.");
+    }
   }
 }
 
 function Logout() {
   let elements = document.querySelectorAll(".loginPage");
   elements.forEach((element) => {
-      element.classList.add("hidden");
+    element.classList.add("hidden");
   });
   document.getElementById("banner").classList.remove("hidden");
   alert("You have been logged out successfully! 👋");

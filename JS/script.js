@@ -146,5 +146,39 @@ const fetchSynonyms = (synonyms) => {
   });
 };
 
+function Login() {
+  const user = document.getElementById("name").value;
+  const pass = document.getElementById("pass").value;
+
+  if (!user) {
+    alert("Please enter your username!");
+
+  } else {
+      if (pass === "123456") {
+          document.getElementById("banner").classList.add("hidden");
+          let elements = document.querySelectorAll(".loginPage");
+          elements.forEach((element) => {
+              element.classList.remove("hidden");
+          });
+
+          alert("Welcome To English জানালা, " + user + "! 🎉");
+
+      } else {
+          alert("Incorrect Password! Please try again.");
+      }
+  }
+}
+
+function Logout() {
+  let elements = document.querySelectorAll(".loginPage");
+  elements.forEach((element) => {
+      element.classList.add("hidden");
+  });
+  document.getElementById("banner").classList.remove("hidden");
+  alert("You have been logged out successfully! 👋");
+}
+
+
 //   Called All the functions
+
 fetchLesson();

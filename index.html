@@ -27,7 +27,7 @@
         }
 
         .hindSiliguri {
-            font-family: 'Hind Siliguri', sans-serif;
+            font-family : 'Hind Siliguri', sans-serif;
         }
 
         .active {
@@ -43,7 +43,7 @@
 <body>
     <!-- Header Section -->
     <header class="">
-        <nav class="border border-[rgb(198,_189,_189)] backdrop-blur-[40px] box-border">
+        <nav class="loginPage hidden fixed top-0 left-0 w-full z-50 border border-[rgb(198,_189,_189)] backdrop-blur-[40px] box-border">
             <div class="px-32 navbar bg-[linear-gradient(to_top,_#d2d2d230,_#80808030)] shadow-sm  ">
                 <div class="navbar-start">
                     <a class="flex items-center font-bold text-xl" href="./index.html">English<img
@@ -56,14 +56,14 @@
                     <a href="#vocabulary"
                         class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]  hover:text-white hover:bg-[rgb(66,42,213)]"><img
                             src="./Assets/fa-book-open.png" alt="" class="bg-white p-1 rounded-full">Learn</a>
-                    <a
+                    <a onclick="Logout()"
                         class="btn text-[rgb(66,42,213)] border-[rgb(66,42,213)]  hover:text-white hover:bg-[rgb(66,42,213)]"><img
                             src="./Assets/fa-arrow-right-from-bracket.png" alt=""
                             class="bg-white p-1 rounded-full">Logout</a>
                 </div>
             </div>
         </nav>
-        <section class="">
+        <section id="banner">
             <div class="p-32">
                 <div class="flex  flex-col  lg:flex-row-reverse">
                     <div>
@@ -78,10 +78,10 @@
                         <div class="flex gap-4 flex-col">
                             <fieldset class="fieldset">
                                 <input type="text" id="name" class="input" placeholder="Enter Your Name" />
-                                <input type="text" id="password" class="input" placeholder="Enter Your Code (123456)" />
+                                <input type="password" id="pass" class="input" placeholder="Enter Your Code (123456)" />
                             </fieldset>
                             <div>
-                                <button class="btn btn-primary">Get Started</button>
+                                <button onclick="Login()" class="btn btn-primary">Get Started</button>
                                 
                             </div>
 
@@ -94,7 +94,7 @@
     </header>
 
     <!-- Main Section -->
-    <main class="p-32">
+    <main class="p-32 loginPage hidden">
 
         <!-- For Modals -->
 
@@ -136,6 +136,7 @@
                 </div>
 
                 <div id="lesson-content" class="m-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                    
 
                 </div>
 
